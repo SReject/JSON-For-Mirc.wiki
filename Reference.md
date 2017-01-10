@@ -14,43 +14,44 @@ The following is a reference to all commands and identifiers provided by JSON Fo
 ### Identifier Props/Properties  
 > Similar to command switches, identifier properties alter how the inputs are processed or how the identifier behaves. Properties are appended to the identifer via prefixing the prop with `.`.
 
-# `/JSONList`
-# `/JSONOpen -dbfuUw @Name @Input`
-# `/JSONHttpMethod @Name @Method`
-# `/JSONHttpHeader @Name @Header @Value`
-# `/JSONHttpFetch -bf @Name @data`
-# `$JSON(@Name|Ref|N)`
-# `$JSON(@Name|Ref|N, @Members...)`
-# `$JSON(@Name|Ref|N, @Members...) Fuzzy Prop Prefix`
-# `$JSON(@Name|Ref|N, @Members...) toBvar Prop suffix`
-# `$JSON(@Name|Ref|N, @File, @Members...) toFile Prop suffix`
-# `$JSON(@Name|Ref|N).State`
-# `$JSON(@Name|Ref|N).InputType`
-# `$JSON(@Name|Ref|N).Input`
-# `$JSON(@Name|Ref|N).IsChild`
-# `$JSON(@Name|Ref|N).Error`
-# `$JSON(@Name|Ref|N).HttpParse`
-# `$JSON(@Name|Ref|N).HttpStatus`
-# `$JSON(@Name|Ref|N).HttpStatusText`
-# `$JSON(@Name|Ref|N, @header).HttpHeader`
-# `$JSON(@Name|Ref|N).HttpHeaders`
-# `$JSON(@Name|Ref|N).HttpHead`
-# `$JSON(@Name|Ref|N).HttpBody`
-# `$JSON(@Name|Ref|N).HttpResponse`
-# `$JSON(@Name|Ref|N, @Members...).Path`
-# `$JSON(@Name|Ref|N, @Members...).Type`
-# `$JSON(@Name|Ref|N, @Members...).IsContainer`
-# `$JSON(@Name|Ref|N, @Members...).Length`
-# `$JSON(@Name|Ref|N, @Members...).Value`
-# `$JSON(@Name|Ref|N, @Members...).String`
-# `$JSON(@Name|Ref|N, @Members...).Debug`
-# `$JSONForEach(@Name|Ref|N, @Command, @ChildMembers...)`
-# `$JSONPath(@Path, @N)`
-# `$JSONError`
-# `/JSONClose -w @Name`
-# `/JSONShutDown`
-# '/JSONDebug @State`
-# `$JSONDebug`
-# `$JSONVersion(@Short)`
+# Reference
+### `/JSONList`
+### `/JSONOpen -dbfuUw @Name @Input`
+### `/JSONHttpMethod @Name @Method`
+### `/JSONHttpHeader @Name @Header @Value`
+### `/JSONHttpFetch -bf @Name @data`
+### `$JSON(@Name|Ref|N)`
+### `$JSON(@Name|Ref|N, @Members...)`
+### `$JSON(@Name|Ref|N, @Members...) Fuzzy Prop Prefix`
+### `$JSON(@Name|Ref|N, @Members...) toBvar Prop suffix`
+### `$JSON(@Name|Ref|N, @File, @Members...) toFile Prop suffix`
+### `$JSON(@Name|Ref|N).State`
+### `$JSON(@Name|Ref|N).InputType`
+### `$JSON(@Name|Ref|N).Input`
+### `$JSON(@Name|Ref|N).IsChild`
+### `$JSON(@Name|Ref|N).Error`
+### `$JSON(@Name|Ref|N).HttpParse`
+### `$JSON(@Name|Ref|N).HttpStatus`
+### `$JSON(@Name|Ref|N).HttpStatusText`
+### `$JSON(@Name|Ref|N, @header).HttpHeader`
+### `$JSON(@Name|Ref|N).HttpHeaders`
+### `$JSON(@Name|Ref|N).HttpHead`
+### `$JSON(@Name|Ref|N).HttpBody`
+### `$JSON(@Name|Ref|N).HttpResponse`
+### `$JSON(@Name|Ref|N, @Members...).Path`
+### `$JSON(@Name|Ref|N, @Members...).Type`
+### `$JSON(@Name|Ref|N, @Members...).IsContainer`
+### `$JSON(@Name|Ref|N, @Members...).Length`
+### `$JSON(@Name|Ref|N, @Members...).Value`
+### `$JSON(@Name|Ref|N, @Members...).String`
+### `$JSON(@Name|Ref|N, @Members...).Debug`
+### `$JSONForEach(@Name|Ref|N, @Command, @ChildMembers...)`
+### `$JSONPath(@Path, @N)`
+### `$JSONError`
+### `/JSONClose -w @Name`
+### `/JSONShutDown`
+### `/JSONDebug @State`
+### `$JSONDebug`
+### `$JSONVersion(@Short)`
 
 
