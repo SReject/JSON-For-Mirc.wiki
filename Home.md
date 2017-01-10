@@ -1,4 +1,3 @@
-# About
 JSON for mIRC is an mIRC Script to parse and access JSON data from within mIRC.
 
 "But Mr. Reject, there's plenty of these scripts! Why create another?" Well, little one, I find that most of those scripts trade in efficiency for simplicity. Generally speaking most JSON scripts for mIRC reparse the json data each time that data needs to be accessed.
