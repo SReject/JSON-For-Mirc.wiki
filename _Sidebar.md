@@ -1,0 +1,6 @@
+[Home](https://github.com/SReject/JSON-For-Mirc/wiki)  
+[History](https://github.com/SReject/JSON-For-Mirc/wiki/History)
+[Usage Tutorial](https://github.com/SReject/JSON-For-Mirc/wiki/Usage-Tutorial)
+[Reference](https://github.com/SReject/JSON-For-Mirc/wiki/Reference)
+[Licenses](https://github.com/SReject/JSON-For-Mirc/wiki/Licenses)
+[Contribute](https://github.com/SReject/JSON-For-Mirc/wiki/Contribute)
